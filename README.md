@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Oscar Diaz 👋
 
-<!--
-**winterwebsites/winterwebsites** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web designer & developer behind **Winter Web**. I build custom, bilingual (EN/ES) websites for real businesses.
 
-Here are some ideas to get you started:
+🎓 Software development technician, studying Digital Security Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 5+ years in IT at a multinational company
+
+🌐 Live projects: [jcipremiummotors.com](https://jcipremiummotors.com/) · [brookeroadservices.com](https://brookeroadservices.com/)
+
+📸 Instagram: [@oscar.dh28](https://www.instagram.com/oscar.dh28/)
+
+**Español:** Diseño y desarrollo sitios web a medida para negocios reales. Técnico en desarrollo de software y estudiante de Ingeniería de Seguridad Digital, con más de 5 años de experiencia en el área informática.
